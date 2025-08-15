@@ -1,0 +1,15 @@
+*.png
+*Makefile
+*ui_*
+*.autosave
+*.o
+*moc_*
+*qrc_*
+*.user*
+*.so*
+.qmake.stash
+stream/*.png
+stream/*/*.jpg
+
+
+
